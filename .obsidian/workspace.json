@@ -11,10 +11,17 @@
             "id": "3fdd575194587d3a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "KN-2026-00001-inference-engineering"
             }
           }
         ]
@@ -95,6 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +121,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +164,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -184,8 +194,12 @@
   "active": "3fdd575194587d3a",
   "lastOpenFiles": [
     "99-System/Processing-Registry.md",
+    "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md~",
+    "01-Library/Artificial-Intelligence/KN-2026-00001-inference-engineering.md",
+    "99-System/Instructions/Knowledge-Vault-Instructions.md~",
+    "99-System/Instructions/Knowledge-Vault-Instructions.md",
+    "99-System/Templates/Article-Template.md",
     "99-System/Sources.md",
-    "99-System/Categories.md",
-    "99-System/Templates/Article-Template.md"
+    "99-System/Categories.md"
   ]
 }
